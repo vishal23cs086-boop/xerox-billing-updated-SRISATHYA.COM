@@ -1,0 +1,21 @@
+{
+  "name": "SRI SATHYA XEROX POS",
+  "short_name": "Xerox POS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1e3a8a",
+  "theme_color": "#3b82f6",
+  "description": "SRI SATHYA XEROX & E SERVICES Offline POS System",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
